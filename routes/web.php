@@ -43,6 +43,14 @@ Route::get('/send-mail', [MailController::class, 'sendTestMail']);
 
 Route::post('/create-post', [CreatePost::class, 'create_post']);
 
+Route::get('/edit-post/{postData}', [CreatePost::class, 'edit_post']);
+
+Route::put('/edit-post/{updatePostData}', [CreatePost::class, 'update_post']);
+
+Route::delete('/delete-post/{deletePostData}', [CreatePost::class, 'delete_post']);
+
+Route::get('/postlist', [CreatePost::class, 'post_list']);
+
 // Route::get('/', function () {
 //     return view('home');
 // });
